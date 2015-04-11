@@ -9,4 +9,4 @@ The current plan for this software is as follows:
 * An automatic differentiation package will allow the Jacobian to be performed quickly and allow new models to be tested quickly and easily
 * The output can be sent to other software (e.g. MATLAB via .mat files) for analysis and plotting
 
-For more information about what is completed and what is left to do, please see the "To Do" page.
+For more information about what is completed and what is left to do, [please see the "To Do" page.](https://github.com/trf86/LiBatterySimCpp/wiki/To-Do)
