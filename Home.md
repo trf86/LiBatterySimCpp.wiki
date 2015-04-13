@@ -1,6 +1,6 @@
 Welcome to the LiBatterySim++ wiki!
 
-The goal of LiBatterySim++ is to create a single software package capable of handling both standard industry models as well as new research models. By exploiting C++ features, such as operator overloading, automatic differentiation and class templates can be used to create a framework that offers speed and flexibility.  
+The goal of LiBatterySim++ is to create a single software package capable of handling both standard industry models as well as new research models. By exploiting C++ features, such as operator overloading, automatic differentiation and class templating, a framework that offers speed and flexibility can be created to generate results from current models as well as newly developed ones.
 
 The current plan for this software is as follows:
 * The main function will tie the pieces together, initializing variables and objects, and coordinating the input, output, and non-linear solver functions
